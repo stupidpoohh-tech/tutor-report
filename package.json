@@ -1,0 +1,1 @@
+{"name":"tutor-report","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node --check app.js && node --check functions/api.js"}}
