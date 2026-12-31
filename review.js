@@ -41,3 +41,13 @@ get('all').onclick=()=>{const open=!defs.every(d=>d.open);defs.forEach(d=>d.open
 
 progress();
 }
+document.querySelectorAll('.cut').forEach(button=>{
+ button.onclick=()=>{
+  const block=button.closest('.analysis');
+  const on=block.classList.toggle('short');
+  button.setAttribute('aria-pressed',String(on));
+  button.textContent=on?'원문 복원':'수식어 지우기';
+ }
+});
+const printNote=document.getElementById('printNote');
+if(printNote)printNote.onclick=()=>window.print();
